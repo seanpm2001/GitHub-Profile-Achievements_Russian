@@ -9,8 +9,8 @@
 
 |                                 Значок                                 | Название                          | Можно получить?                          | Как получить?                                                                                                                                                                                                           |
 |:----------------------------------------------------------------------:|-----------------------------------|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|   ![Значок за достижение Heart On Your Sleeve][heart-on-your-sleeve]   | **Heart On Your Sleeve**          | Проходит тестирование | Отреагируйте на что-либо на GitHub с помощью эмодзи ❤️. |
-|         ![Значок за достижение Open Sourcerer][open-sourcerer]         | **Open Sourcerer**                | Проходит тестирование | Вы сделали PR в несколько общедоступных репозиториев и эти PR были смёржены. |
+|   ![Значок за достижение Heart On Your Sleeve][heart-on-your-sleeve]   | **Heart On Your Sleeve**          | Нет | Экспериментальное достижение отключено: [сообщение GitHub][experimental-achievements-status]. |
+|         ![Значок за достижение Open Sourcerer][open-sourcerer]         | **Open Sourcerer**                | Нет | Экспериментальное достижение отключено: [сообщение GitHub][experimental-achievements-status]. |
 |             ![Значок за достижение Starstruck][starstruck]             | **Starstruck**                    | Да | Созданный вами репозиторий должен получить <span class="fw-bold">16 звёзд</span> или больше.                                                                                                                            |
 |              ![Значок за достижение Quickdraw][quickdraw]              | **Quickdraw**                     | Да | Выдаётся, если вы хотя бы один раз закрыли `issue` или смёржили `pull request` <span class="fw-bold">в течение 5 минут</span> после открытия.                                                                           |
 |    ![Значок за достижение Pair Extraordinaire][pair-extraordinaire]    | **Pair Extraordinaire**           | Да | Был смёржен один или несколько `pull request`, который вы делали в соавторстве с другими разработчиками.                                                                                                                |
@@ -33,6 +33,7 @@
 [arctic-code-vault]: https://github.githubassets.com/images/modules/profile/achievements/arctic-code-vault-contributor-default.png
 [heart-on-your-sleeve]: https://github.githubassets.com/images/modules/profile/achievements/heart-on-your-sleeve-default.png
 [open-sourcerer]: https://github.githubassets.com/images/modules/profile/achievements/open-sourcerer-default.png
+[experimental-achievements-status]: https://github.com/orgs/community/discussions/190877#discussioncomment-16350231
 
 <br>
 
@@ -40,6 +41,10 @@
 
 Для получения большинства значков необходимо произвести некоторое действие однократно, но в ряде случаев действие
 необходимо произвести несколько раз.
+
+Пороги ниже — ориентиры сообщества, а не официальные правила: [GitHub не публикует точные критерии][achievement-criteria]. Уровни двух отключённых экспериментальных значков оставлены для справки.
+
+[achievement-criteria]: https://docs.github.com/en/account-and-profile/reference/profile-reference#earning-achievements
 
 | Достижение               |       По-умолчанию        |      Бронзовый      |     Серебряный      |        Золотой        |
 |:-------------------------|:-------------------------:|:-------------------:|:-------------------:|:---------------------:|
